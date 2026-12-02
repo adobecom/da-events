@@ -20,7 +20,7 @@ Supporting content: `/drafts/ema-poc/fragments/speakers-online-1..3`, `/drafts/e
 
 Shared navigation and footer are not built by page import and were not migrated.
 
-**Copy in bacom (2026-12-02):** all 557 documents and 15 media files were copied to `adobecom/da-bacom` `/drafts/summit-na/` (`/na` → `/drafts/summit-na/`, `/na/<page>` → `/drafts/summit-na/<page>`, links rewritten) and previewed on `main--da-bacom--adobecom.aem.page`. The da-events copy under `/drafts/ema-poc/` stays the working copy; later edits are not synced to bacom.
+**Copy in bacom (2026-12-02):** all 557 documents and 15 media files were copied to `adobecom/da-bacom` `/drafts/summit-na/` (`/na` → `/drafts/summit-na/`, `/na/<page>` → `/drafts/summit-na/<page>`, links rewritten) and previewed on `main--da-bacom--adobecom.aem.page`. The da-events copy under `/drafts/ema-poc/` stays the working copy; later edits are not synced to bacom. All 15 bacom pages have `with-event-libs | true` page metadata (2026-12-02), the opt-in from da-bacom PR #294 / event-libs PR #641.
 
 ## Redirecting sitemap URLs
 
