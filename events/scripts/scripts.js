@@ -235,6 +235,7 @@ const CONFIG = {
     ch_fr: { ietf: 'fr-CH', tk: 'hah7vzn.css', exl: 'fr', base: 'fr' },
     ch_it: { ietf: 'it-CH', tk: 'hah7vzn.css', base: 'it' },
     cis_en: { ietf: 'en', tk: 'hah7vzn.css', base: '' },
+    cis_ru: { ietf: 'ru', tk: 'qxw8hzm.css', base: 'ru' },
     cl: { ietf: 'es-CL', tk: 'hah7vzn.css', base: 'es' },
     cn: { ietf: 'zh-CN', tk: 'qxw8hzm' },
     co: { ietf: 'es-CO', tk: 'hah7vzn.css', base: 'es' },
